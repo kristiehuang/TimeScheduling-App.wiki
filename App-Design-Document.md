@@ -86,16 +86,16 @@ Host creates event & determines timeframes. Host shares to event attendees. Even
 #### Week 1
 _planning your app_
 * [goals for the week]
-Firebase implementation, user authentication, basic app architecture/UI, create event details, save event/user to Firebase storage/database, create calendar week as tableView -> popup segue view -> select hours
+Planning/Hackathon, Firebase implementation, user authentication, basic app architecture/UI
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-Continue Wk1, app architecture, share w/ other users (like timeline implementation on Makestagram) to vote, merge votes, user-testing
+Continue wk 1, create event details, save event/user to Firebase storage/database, create calendar week as tableView -> popup segue view -> select hours, app architecture, share w/ other users (like timeline implementation on Makestagram) to vote
 
 #### Week 3
 * [goals for the week]
-Continue wk2, display top results, host finalizes best time, share finalized event details via social platforms, save to calendar, options to edit & save event
+Continue wk2, merge votes, user-testing, display top results, host finalizes best time, share finalized event details via social platforms, save to calendar, options to edit & save event
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
@@ -109,6 +109,6 @@ Continue wk4, user-testing, improve UI, splash screen, sign-in via Google/implem
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
-Continue wk5, submit to App Store, market
+Continue wk5, submit to App Store, screenshots/mockups, market
 
 [Back to top ^](#)
