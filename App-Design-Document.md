@@ -91,12 +91,12 @@ Planning/Hackathon, Firebase implementation, user authentication, basic app arch
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
-Continue wk 1, 
-create event details
-save event/user to Firebase storage/database
-cocoapods calendar
-app architecture
-share w/ other users (like timeline implementation on Makestagram) to vote
+* Continue wk 1, 
+* create event details
+* save event/user to Firebase storage/database
+* cocoapods calendar
+* app architecture
+* share w/ other users (like timeline implementation on Makestagram) to vote
 
 #### Week 3
 * [goals for the week]
