@@ -95,7 +95,7 @@ Continue wk 1, create event details, save event/user to Firebase storage/databas
 
 #### Week 3
 * [goals for the week]
-Continue wk2, merge votes, user-testing, display top results, implement search bar, host finalizes best time, share finalized event details via social platforms, save to calendar, options to edit & save event
+Continue wk2, merge votes, user-testing, display top results, implement past/present/future tab bar, implement search bar, host finalizes best time, share finalized event details via social platforms, save to calendar, options to edit & save event
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
