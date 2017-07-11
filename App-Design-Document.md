@@ -93,23 +93,43 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 * Continue wk 1, 
 * create event details
-* save event/user to Firebase storage/database
 * cocoapods calendar
-* app architecture
+
+
+***
+* create event class
+* save event/user to Firebase storage/database
 * share w/ other users (like timeline implementation on Makestagram) to vote
 
 #### Week 3
 * [goals for the week]
-Continue wk2, merge votes, user-testing, display top results, implement past/present/future tab bar controller, implement search bar, host finalizes best time, share finalized event details via social platforms, save to calendar, options to edit & save event
+Continue wk2
+* merge votes
+* user-testing
+* display top results
+* implement past/present/future tab bar controller
+* implement search bar
+* host finalizes best time
+* share finalized event details via social platforms
+* save to calendar
+* options to edit & save event
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
-Continue wk3, improve UI, location randomize/suggest (use API?), notification, commenting features
+Continue wk3
+* improve UI
+* location randomize/suggest (use API?)
+* notification
+* commenting features
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
-Continue wk4, user-testing, improve UI, splash screen, sign-in via Google/implement Google Calendar
+Continue wk4
+* user-testing
+* improve UI
+* splash screen
+* sign-in via Google/implement Google Calendar
 
 #### Week 6
 _submitting to the App Store_
