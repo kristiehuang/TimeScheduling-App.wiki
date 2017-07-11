@@ -99,6 +99,7 @@ _finishing a usable build_
 ***
 * create event class
 * save event/user to Firebase storage/database
+* show saved events on home page (like Notes but using Firebase storage/database)
 * share w/ other users (like timeline implementation on Makestagram) to vote
 
 #### Week 3
