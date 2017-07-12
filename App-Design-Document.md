@@ -94,18 +94,18 @@ _finishing a usable build_
 * Continue wk 1, 
 * create event details
 * cocoapods calendar
-
-
-***
 * create event class
-* save event/user to Firebase storage/database
+* save event/user to Firebase database
 * show saved events on home page (like Notes but using Firebase storage/database)
-* share w/ other users (like timeline implementation on Makestagram) to vote
+***
+* save selected dates to database (select more than 1 at a time)
+* share w/ other users (like timeline implementation on Makestagram) to vote, view diff events that ur invited to
+* show creation date / host (add host to database)
+* merge votes
 
 #### Week 3
 * [goals for the week]
 Continue wk2
-* merge votes
 * user-testing
 * display top results
 * implement past/present/future tab bar controller
@@ -113,7 +113,7 @@ Continue wk2
 * host finalizes best time
 * share finalized event details via social platforms
 * save to calendar
-* options to edit & save event
+* options to edit event
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
