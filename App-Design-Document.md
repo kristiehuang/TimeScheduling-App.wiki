@@ -121,7 +121,7 @@ Continue wk2
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Continue wk3
-* improve UI
+* improve UI - highlight today's date
 * location randomize/suggest (use API?)
 * notification
 * commenting features
