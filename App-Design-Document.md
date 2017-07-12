@@ -97,8 +97,8 @@ _finishing a usable build_
 * create event class
 * save event/user to Firebase database
 * show saved events on home page (like Notes but using Firebase storage/database)
-***
 * select more than 1 date at a time
+***
 * select date, open daily/hour view
 * save selected dates to database (select more than 1 at a time)
 * invite other users, users must be in database
@@ -110,6 +110,8 @@ _finishing a usable build_
 * [goals for the week]
 Continue wk2
 * user-testing
+* implement range of dates
+* drag/longpress gestures to select range of dates
 * display top results
 * implement past/present/future tab bar controller
 * implement search bar
