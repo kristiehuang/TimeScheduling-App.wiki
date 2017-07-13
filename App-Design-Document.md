@@ -100,6 +100,7 @@ _finishing a usable build_
 * select more than 1 date at a time
 * save selected dates to database (select more than 1 at a time)
 ***
+* show all events on home table view
 * bring back dates casted as Date
 * merge votes
 * select date, open daily/hour view
