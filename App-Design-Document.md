@@ -98,13 +98,14 @@ _finishing a usable build_
 * save event/user to Firebase database
 * show saved events on home page (like Notes but using Firebase storage/database)
 * select more than 1 date at a time
-***
-* select date, open daily/hour view
 * save selected dates to database (select more than 1 at a time)
+***
+* bring back dates casted as Date
+* merge votes
+* select date, open daily/hour view
 * invite other users, users must be in database
 * based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
-* show creation date / host (add host to database)
-* merge votes
+* show creation date / host on label (add host to database)
 
 #### Week 3
 * [goals for the week]
