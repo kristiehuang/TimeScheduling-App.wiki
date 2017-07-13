@@ -100,7 +100,9 @@ _finishing a usable build_
 * select more than 1 date at a time
 * save selected dates to database (select more than 1 at a time)
 ***
-* show all events on home table view -- pull from Firebase & use Firebase data to populate array, to display on timeline -- (makestagram show function)
+* save logged in user
+* display table array on tableview
+* populate array w/ data from Firebase (show func)
 * bring back dates casted as Date
 * merge votes
 * select date, open daily/hour view
