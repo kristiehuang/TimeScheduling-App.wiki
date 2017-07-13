@@ -99,10 +99,11 @@ _finishing a usable build_
 * show saved events on home page (like Notes but using Firebase storage/database)
 * select more than 1 date at a time
 * save selected dates to database (select more than 1 at a time)
-***
-* save logged in user
 * display table array on tableview
 * populate array w/ data from Firebase (show func)
+***
+* have table reload every time
+* save logged in user
 * bring back dates casted as Date
 * merge votes
 * select date, open daily/hour view
