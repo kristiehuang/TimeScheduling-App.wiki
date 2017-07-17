@@ -102,7 +102,10 @@ _finishing a usable build_
 * display table array on tableview
 * populate array w/ data from Firebase (show func)
 * have table reload every time
-***
+
+#### Week 3
+* [goals for the week]
+Continue wk2
 * save logged in user
 * bring back dates casted as Date
 * merge votes
@@ -110,10 +113,6 @@ _finishing a usable build_
 * invite other users, users must be in database
 * based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
 * show creation date / host on label (add host to database)
-
-#### Week 3
-* [goals for the week]
-Continue wk2
 * user-testing
 * implement range of dates
 * drag/longpress gestures to select range of dates
