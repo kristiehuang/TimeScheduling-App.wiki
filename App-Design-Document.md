@@ -106,18 +106,20 @@ _finishing a usable build_
 #### Week 3
 * [goals for the week]
 Continue wk2
+* display top results
+***
+* reorganize view controllers/architecture
 * save logged in user
+* invite other users, users must be in database
 * create popup when selected date, implement datePicker in popup
 * bring back dates casted as Date
 * merge votes
 * select date, open daily/hour view (use UIDatePicker)
-* invite other users, users must be in database
 * based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
 * show creation date / host on label (add host to database)
 * user-testing
 * implement range of dates
 * drag/longpress gestures to select range of dates
-* display top results
 * implement past/present/future tab bar controller
 * implement search bar
 * host finalizes best time
@@ -139,6 +141,7 @@ _starting the polish_
 Continue wk4
 * user-testing
 * improve UI
+* add profile pics
 * splash screen
 * sign-in via Google/implement Google Calendar
 
