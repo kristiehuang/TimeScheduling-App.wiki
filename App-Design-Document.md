@@ -107,30 +107,31 @@ _finishing a usable build_
 * [goals for the week]
 Continue wk2
 * display top results
-***
+* display dates as Jan 1, 2017
 * reorganize view controllers/architecture
 * save logged in user
+***
+*Wed*
+* drag/longpress gestures to select range of dates
+* save range of dates
 * invite other users, users must be in database
-* create popup when selected date, implement datePicker in popup
-* bring back dates casted as Date
+* display users in findFriends popup
+* redesign invitee-view on event controller, orange select on top of highlighted
 * merge votes
-* select date, open daily/hour view (use UIDatePicker)
+*Thurs*
+* create popup when selected date, implement datePicker in popup
 * based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
 * show creation date / host on label (add host to database)
 * user-testing
-* implement range of dates
-* drag/longpress gestures to select range of dates
 * implement past/present/future tab bar controller
 * implement search bar
 * host finalizes best time
 * share finalized event details via social platforms
-* save to calendar
-* options to edit event
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Continue wk3
-* improve UI - highlight today's date
+* improve UI - highlight today's date, add profile pic
 * location randomize/suggest (use API?)
 * notification
 * commenting features
@@ -140,10 +141,11 @@ _starting the polish_
 * [goals for the week]
 Continue wk4
 * user-testing
-* improve UI
-* add profile pics
+* user logout
+* clean UI
 * splash screen
 * sign-in via Google/implement Google Calendar
+* save to calendar
 
 #### Week 6
 _submitting to the App Store_
