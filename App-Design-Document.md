@@ -145,6 +145,9 @@ Continue wk4
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
-Continue wk5, submit to App Store, screenshots/mockups, market
+* Continue wk5
+* submit to App Store
+* dynamic link invites on Firebase (https://firebase.google.com/docs/invites/ios)
+* screenshots/mockups
 
 [Back to top ^](#)
