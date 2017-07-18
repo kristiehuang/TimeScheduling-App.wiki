@@ -110,14 +110,15 @@ Continue wk2
 * display dates as Jan 1, 2017
 * reorganize view controllers/architecture
 * save logged in user
+* drag/longpress gestures to select range of dates
 ***
 *Wed*
-* drag/longpress gestures to select range of dates
 * save range of dates
 * invite other users, users must be in database
 * display users in findFriends popup
 * redesign invitee-view on event controller, orange select on top of highlighted
 * merge votes
+* 
 *Thurs*
 * create popup when selected date, implement datePicker in popup
 * based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
