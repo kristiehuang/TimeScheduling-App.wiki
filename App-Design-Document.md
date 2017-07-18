@@ -107,6 +107,7 @@ _finishing a usable build_
 * [goals for the week]
 Continue wk2
 * save logged in user
+* create popup when selected date, implement datePicker in popup
 * bring back dates casted as Date
 * merge votes
 * select date, open daily/hour view (use UIDatePicker)
