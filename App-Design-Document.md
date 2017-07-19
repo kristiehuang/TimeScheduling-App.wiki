@@ -111,11 +111,11 @@ Continue wk2
 * reorganize view controllers/architecture
 * save logged in user
 * drag/longpress gestures to select range of dates
-***
 *Wed*
-* save range of dates
-* invite other users, users must be in database
 * display users in findFriends popup
+***
+* invite other users, users must be in database
+* save range of dates
 * redesign invitee-view on event controller, orange select on top of highlighted
 * merge votes
 * 
