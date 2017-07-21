@@ -111,29 +111,25 @@ Continue wk2
 * reorganize view controllers/architecture
 * save logged in user
 * drag/longpress gestures to select range of dates
-*
-*Wed*
 * display users in findFriends popup
-***
 * invite other users on same event
+***
+* based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
 * invited users see events on timeline
 * save range of dates
 * redesign invitee-view on event controller, orange select on top of highlighted
 * merge votes
-* 
-*Thurs*
+
+#### Week 4
+* [goals for the week, should be finishing all core features]
+Continue wk3
 * create popup when selected date, implement datePicker in popup
-* based on user, view diff events (like timeline) that ur invited to ((sort by tab bar))
 * show creation date / host on label (add host to database)
 * user-testing
 * implement past/present/future tab bar controller
 * implement search bar
 * host finalizes best time
 * share finalized event details via social platforms
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-Continue wk3
 * improve UI - highlight today's date, add profile pic
 * location randomize/suggest (use API?)
 * notification
