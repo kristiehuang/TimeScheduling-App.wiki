@@ -115,6 +115,7 @@ Continue wk2
 * invite other users on same event
 * invited/hosting both displayed on table cell
 ***
+* differentiate view controller based on invited/hosting
 * differentiate event tablecell based on invited/hosting
 * save range of dates
 * redesign invitee-view on event controller, orange select on top of highlighted
