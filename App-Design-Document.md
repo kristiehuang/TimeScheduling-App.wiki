@@ -114,25 +114,36 @@ Continue wk2
 * display users in findFriends popup
 * invite other users on same event
 * invited/hosting both displayed on table cell
-***
 * differentiate view controller based on invited/hosting
 * differentiate event tablecell based on invited/hosting
-* save range of dates
-* redesign invitee-view on event controller, orange select on top of highlighted
-* merge votes
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Continue wk3
-* create popup when selected date, implement datePicker in popup
+* **Mon**
+* email to user when invited / invitee sees popup screen
+* sort EventTableView cells / or change indicator color by hosting/invited
+* fix invitee calendar view
+* allow invitees to select & save dates
+* merge votes, create new database entries
+* display in best dates controller
+ * **Tues**
+* select more than 1 range of dates
+* display range of dates as r a n ge
+* redesign invitee-view on event controller, orange select on top of highlighted
+* **Wed**
 * show creation date / host on label (add host to database)
 * user-testing
-* implement past/present/future tab bar controller
+* **Thurs**
 * implement search bar
 * host finalizes best time
+* create popup when selected date, implement datePicker in popup
+* add time in view controller & database
 * share finalized event details via social platforms
 * improve UI - highlight today's date, add profile pic
-* location randomize/suggest (use API?)
+* sign-in via Google/implement Google Calendar
+* save to calendar
+* location randomize/suggest (use API?) // or just location textbox 
 * notification
 * commenting features
 
@@ -140,18 +151,15 @@ Continue wk3
 _starting the polish_
 * [goals for the week]
 Continue wk4
-* user-testing
 * user logout
-* clean UI
-* splash screen
-* sign-in via Google/implement Google Calendar
-* save to calendar
+
 
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 * Continue wk5
 * submit to App Store
+* clean UI
 * dynamic link invites on Firebase (https://firebase.google.com/docs/invites/ios)
 * screenshots/mockups
 
