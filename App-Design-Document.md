@@ -115,14 +115,13 @@ Continue wk2
 * invite other users on same event
 * invited/hosting both displayed on table cell
 * differentiate view controller based on invited/hosting
-* differentiate event tablecell based on invited/hosting
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Continue wk3
 * **Mon**
-* email to user when invited / invitee sees popup screen
-* sort EventTableView cells / or change indicator color by hosting/invited
+* when invited, sends text/email to invitees. invitees prompted to download app.
+* sort EventTableView cells / or change indicator color by hosting/invited / distinguish table cell
 * fix invitee calendar view
 * allow invitees to select & save dates
 * merge votes, create new database entries
@@ -130,6 +129,7 @@ Continue wk3
  * **Tues**
 * select more than 1 range of dates
 * display range of dates as r a n ge
+* display friends only in invitee, search bar in friends/invitees
 * redesign invitee-view on event controller, orange select on top of highlighted
 * **Wed**
 * show creation date / host on label (add host to database)
