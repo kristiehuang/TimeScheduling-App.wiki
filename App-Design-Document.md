@@ -120,12 +120,12 @@ Continue wk2
 * [goals for the week, should be finishing all core features]
 Continue wk3
 * **Mon**
-* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
-* sort EventTableView cells / or change indicator color by hosting/invited / distinguish table cell
 * fix invitee calendar view
 * allow invitees to select & save dates
 * merge votes, create new database entries
 * display in best dates controller
+* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
+* create different sections of EventTableView, sort by hosting/inviting
  * **Tues**
 * select more than 1 range of dates
 * display range of dates as r a n ge
@@ -141,6 +141,8 @@ Continue wk3
 * add time in view controller & database
 * share finalized event details via social platforms
 * improve UI - highlight today's date, add profile pic
+* change indicator color
+* fix "host | responses | status"
 * sign-in via Google/implement Google Calendar
 * save to calendar
 * location randomize/suggest (use API?) // or just location textbox 
