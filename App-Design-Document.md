@@ -123,6 +123,7 @@ Continue wk3
 * fix invitee calendar view
 * allow invitees to select & save dates
 * merge votes, create new database entries
+***
 * display in best dates controller
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
 * create different sections of EventTableView, sort by hosting/inviting
@@ -130,6 +131,7 @@ Continue wk3
 * select more than 1 range of dates
 * display range of dates as r a n ge
 * display friends only in invitee, search bar in friends/invitees
+* display invitees in invitee table view. also remove from there.
 * redesign invitee-view on event controller, orange select on top of highlighted
 * **Wed**
 * show creation date / host on label (add host to database)
@@ -154,6 +156,7 @@ _starting the polish_
 * [goals for the week]
 Continue wk4
 * user logout
+* user-testing, new features
 
 
 #### Week 6
