@@ -119,9 +119,8 @@ Continue wk2
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Continue wk3
-* anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
 * **Mon**
-* when invited, sends text/email to invitees. invitees prompted to download app.
+* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
 * sort EventTableView cells / or change indicator color by hosting/invited / distinguish table cell
 * fix invitee calendar view
 * allow invitees to select & save dates
