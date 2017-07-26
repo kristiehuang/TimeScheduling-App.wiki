@@ -119,26 +119,30 @@ Continue wk2
 #### Week 4
 * [goals for the week, should be finishing all core features]
 Continue wk3
-* **Mon**
 * fix invitee calendar view
 * allow invitees to select & save dates
 * merge votes, create new database entries
-***
 * display in best dates controller
+***
+* format dates as "July 23, 2017"
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
 * create different sections of EventTableView, sort by hosting/inviting
- * **Tues**
 * select more than 1 range of dates
 * display range of dates as r a n ge
 * display friends only in invitee, search bar in friends/invitees
 * display invitees in invitee table view. also remove from there.
 * redesign invitee-view on event controller, orange select on top of highlighted
-* **Wed**
 * show creation date / host on label (add host to database)
 * user-testing
-* **Thurs**
 * implement search bar
 * host finalizes best time
+
+
+#### Week 5
+_starting the polish_
+* [goals for the week]
+Continue wk4
+* user logout
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
 * share finalized event details via social platforms
@@ -150,12 +154,6 @@ Continue wk3
 * location randomize/suggest (use API?) // or just location textbox 
 * notification
 * commenting features
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-Continue wk4
-* user logout
 * user-testing, new features
 
 
