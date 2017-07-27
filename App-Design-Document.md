@@ -124,6 +124,7 @@ Continue wk3
 * merge votes, create new database entries
 * display in best dates controller
 ***
+* if date already selected, display
 * select more than 1 range of dates
 * display range of dates as r a n ge
 * display friends only in invitee, search bar in friends/invitees
