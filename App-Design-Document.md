@@ -124,37 +124,29 @@ Continue wk3
 * merge votes, create new database entries
 * display in best dates controller
 ***
-* format dates as "July 23, 2017"
-* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
-* create different sections of EventTableView, sort by hosting/inviting
 * select more than 1 range of dates
 * display range of dates as r a n ge
 * display friends only in invitee, search bar in friends/invitees
+***
 * display invitees in invitee table view. also remove from there.
 * redesign invitee-view on event controller, orange select on top of highlighted
-* show creation date / host on label (add host to database)
-* user-testing
-* implement search bar
 * host finalizes best time
-
+* format dates as "July 23, 2017"
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 Continue wk4
 * user logout
+* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
+* create different sections of EventTableView, sort by hosting/inviting
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
 * share finalized event details via social platforms
 * improve UI - highlight today's date, add profile pic
 * change indicator color
 * fix "host | responses | status"
-* sign-in via Google/implement Google Calendar
-* save to calendar
-* location randomize/suggest (use API?) // or just location textbox 
-* notification
-* commenting features
-* user-testing, new features
+* search bar
 
 
 #### Week 6
@@ -164,6 +156,12 @@ _submitting to the App Store_
 * submit to App Store
 * clean UI
 * dynamic link invites on Firebase (https://firebase.google.com/docs/invites/ios)
+* sign-in via Google/implement Google Calendar
+* save to calendar
+* location randomize/suggest (use API?) // or just location textbox 
+* notification
+* commenting features
+* user-testing, new features
 * screenshots/mockups
 
 [Back to top ^](#)
