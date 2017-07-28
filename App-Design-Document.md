@@ -129,6 +129,7 @@ Continue wk3
 ***
 * remove invitees from inviteeVC.
 * redesign invitee-view on event controller, orange select on top of highlighted
+* host dates in separate databse entry.
 * host finalizes best time
 * format dates as "July 23, 2017"
 * select more than 1 range of dates
