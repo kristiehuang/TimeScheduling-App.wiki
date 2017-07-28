@@ -124,9 +124,10 @@ Continue wk3
 * merge votes, create new database entries
 * display in best dates controller
 * cannot select dates in indate/outdate
-***
-* display invitees in invitee table view. also remove from there.
 * if date already selected, display
+* display invitees in invitee table view.
+***
+* remove invitees from inviteeVC.
 * redesign invitee-view on event controller, orange select on top of highlighted
 * host finalizes best time
 * format dates as "July 23, 2017"
@@ -139,6 +140,7 @@ _starting the polish_
 * [goals for the week]
 Continue wk4
 * user logout
+* reload spinner
 * slide to delete events / trash events from editVC
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 * create different sections of EventTableView, sort by hosting/inviting
