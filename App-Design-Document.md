@@ -123,10 +123,10 @@ Continue wk3
 * allow invitees to select & save dates
 * merge votes, create new database entries
 * display in best dates controller
+* cannot select dates in indate/outdate
 ***
 * if date already selected, display
 * select more than 1 range of dates
-* cannot select dates in indate/outdate
 * display range of dates as r a n ge
 * display friends only in invitee, search bar in friends/invitees
 ***
