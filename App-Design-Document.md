@@ -139,7 +139,7 @@ _starting the polish_
 * [goals for the week]
 Continue wk4
 * user logout
-* slide to delete events / delete events from edit
+* slide to delete events / trash events from editVC
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
