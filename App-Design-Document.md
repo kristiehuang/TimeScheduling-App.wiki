@@ -126,6 +126,7 @@ Continue wk3
 ***
 * if date already selected, display
 * select more than 1 range of dates
+* cannot select dates in indate/outdate
 * display range of dates as r a n ge
 * display friends only in invitee, search bar in friends/invitees
 ***
