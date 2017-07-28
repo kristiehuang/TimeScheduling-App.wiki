@@ -125,15 +125,14 @@ Continue wk3
 * display in best dates controller
 * cannot select dates in indate/outdate
 ***
-* if date already selected, display
-* select more than 1 range of dates
-* display range of dates as r a n ge
-* display friends only in invitee, search bar in friends/invitees
-***
 * display invitees in invitee table view. also remove from there.
+* if date already selected, display
 * redesign invitee-view on event controller, orange select on top of highlighted
 * host finalizes best time
 * format dates as "July 23, 2017"
+* select more than 1 range of dates
+* display range of dates as r a n ge
+* display friends only in invitee
 
 #### Week 5
 _starting the polish_
@@ -141,15 +140,15 @@ _starting the polish_
 Continue wk4
 * user logout
 * slide to delete events / delete events from edit
-* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login.
+* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 * create different sections of EventTableView, sort by hosting/inviting
+* change indicator color
+* fix "host | responses | status"
+* search bar
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
 * share finalized event details via social platforms
 * improve UI - highlight today's date, add profile pic
-* change indicator color
-* fix "host | responses | status"
-* search bar
 
 
 #### Week 6
@@ -160,7 +159,7 @@ _submitting to the App Store_
 * clean UI
 * dynamic link invites on Firebase (https://firebase.google.com/docs/invites/ios)
 * sign-in via Google/implement Google Calendar
-* save to calendar
+* save to calendar EKEventKit
 * location randomize/suggest (use API?) // or just location textbox 
 * notification
 * commenting features
