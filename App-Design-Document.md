@@ -126,12 +126,13 @@ Continue wk3
 * cannot select dates in indate/outdate
 * if date already selected, display
 * display invitees in invitee table view.
+* format dates as "July 23, 2017"
+* fix "host | responses | status"
 ***
-* remove invitees from inviteeVC.
+* remove invitees from inviteeVC. & fix (when editing, invitee broken)
 * redesign invitee-view on event controller, orange select on top of highlighted
 * host dates in separate databse entry.
 * host finalizes best time
-* format dates as "July 23, 2017"
 * select more than 1 range of dates
 * display range of dates as r a n ge
 * display friends only in invitee
@@ -146,7 +147,6 @@ Continue wk4
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
-* fix "host | responses | status"
 * search bar
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
