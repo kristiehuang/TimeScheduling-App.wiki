@@ -133,9 +133,6 @@ Continue wk3
 * redesign invitee-view on event controller, orange select on top of highlighted
 * host dates in separate databse entry.
 * host finalizes best time
-* select more than 1 range of dates
-* display range of dates as r a n ge
-* display friends only in invitee
 
 #### Week 5
 _starting the polish_
@@ -150,6 +147,9 @@ Continue wk4
 * search bar
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
+* select more than 1 range of dates
+* display range of dates as r a n ge
+* display friends only in invitee
 * share finalized event details via social platforms
 * improve UI - highlight today's date, add profile pic
 
