@@ -128,19 +128,20 @@ Continue wk3
 * display invitees in invitee table view.
 * format dates as "July 23, 2017"
 * fix "host | responses | status"
-***
-* remove invitees from inviteeVC. & fix (when editing, invitee broken)
-* redesign invitee-view on event controller, orange select on top of highlighted
-* host dates in separate databse entry.
-* host finalizes best time
+* remove invitees from inviteeVC
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 Continue wk4
 * user logout
-* reload spinner
-* slide to delete events / trash events from editVC
+* slide to delete events
+***
+* redesign invitee-view on event controller, orange select on top of highlighted
+* fix remove invitees from inviteeVC. when editing, invitee delete broken
+* host dates in separate databse entry.
+* host finalizes best time
+* see all invitees
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
