@@ -140,6 +140,8 @@ Continue wk4
 * when editing, not working as expected.
 ***
 * redesign invitee-view on event controller, orange select on top of highlighted
+* show host (or existing) dates in light blue.
+* show selected date in orange
 * host dates in separate databse entry.
 * stars my dates
 * host finalizes best time
