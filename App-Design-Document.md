@@ -136,7 +136,8 @@ _starting the polish_
 Continue wk4
 * user logout
 * slide to delete events
-* fix remove invitees from inviteeVC. when new, invitee delete broken. when editing, not working as expected.
+* fix remove invitees from inviteeVC. when new, invitee delete broken. 
+* when editing, not working as expected.
 ***
 * redesign invitee-view on event controller, orange select on top of highlighted
 * host dates in separate databse entry.
