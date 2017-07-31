@@ -138,17 +138,16 @@ Continue wk4
 * slide to delete events
 * fix remove invitees from inviteeVC. when new, invitee delete broken. 
 * when editing, not working as expected.
-***
-* redesign invitee-view on event controller, orange select on top of highlighted
+* clean up inviteeEmails/Names/myInvitees/blahblah
 * show host (or existing) dates in light blue.
 * show selected date in orange
-* host dates in separate databse entry.
+***
+* redesign invitee-view on event controller, orange select on top of highlighted
+* everyone's dates in separate database entry.
 * stars my dates
 * host finalizes best time
 * see all invitees
-* clean up inviteeEmails/Names/myInvitees/blahblah
 * delete invited event, pops back up
-* delete event doesn't actually delete from database
 * save dates to DatesChosen doesn't work in unwind segue
 * tutorial alert when log in / tutorial in settings
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
