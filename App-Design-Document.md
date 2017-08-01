@@ -141,6 +141,7 @@ Continue wk4
 * clean up inviteeEmails/Names/myInvitees/blahblah
 * show host (or existing) dates in light blue.
 * show selected date in orange
+* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 ***
 * redesign invitee-view on event controller, orange select on top of highlighted
 * everyone's dates in separate database entry.
@@ -150,7 +151,6 @@ Continue wk4
 * delete invited event, pops back up
 * save dates to DatesChosen doesn't work in unwind segue
 * tutorial alert when log in / tutorial in settings
-* when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
 * search bar
@@ -160,8 +160,6 @@ Continue wk4
 * display range of dates as r a n ge
 * display friends only in invitee
 * share finalized event details via social platforms
-* improve UI - highlight today's date, add profile pic
-
 
 #### Week 6
 _submitting to the App Store_
