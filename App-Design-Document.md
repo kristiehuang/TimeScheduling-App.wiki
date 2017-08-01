@@ -144,6 +144,7 @@ Continue wk4
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
 ***
 * redesign invitee-view on event controller, orange select on top of highlighted
+* after download app, must log in using same email that invited with. then display events invited to using email
 * everyone's dates in separate database entry.
 * stars my dates
 * host finalizes best time
@@ -151,9 +152,9 @@ Continue wk4
 * delete invited event, pops back up
 * save dates to DatesChosen doesn't work in unwind segue
 * tutorial alert when log in / tutorial in settings
+* display events on timeline chronologically by creationDate
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
-* search bar
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
 * select more than 1 range of dates
