@@ -142,8 +142,9 @@ Continue wk4
 * show host (or existing) dates in light blue.
 * show selected date in orange
 * when invited, sends text/email to invitees. invitees prompted to download app. anonymous login, fill in name. see EventVC+BestDates. after, redirected to splash/login. //****can invite people who are not users
-***
 * redesign invitee-view on event controller, orange select on top of highlighted
+* login cancel broken
+***
 * after download app, must log in using same email that invited with. then display events invited to using email
 * everyone's dates in separate database entry.
 * stars my dates
