@@ -148,18 +148,19 @@ Continue wk4
 * everyone's dates in separate database entry.
 * stars my dates
 * host finalizes best time
-* see all invitees
 * delete invited event, pops back up
 * save dates to DatesChosen doesn't work in unwind segue
 * tutorial alert when log in / tutorial in settings
 * display events on timeline chronologically by creationDate
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
+* add to calendar
 * create popup when selected date, implement datePicker in popup
 * add time in view controller & database
 * select more than 1 range of dates
 * display range of dates as r a n ge
 * display friends only in invitee
+* see all invitees in bestDatesVC
 * share finalized event details via social platforms
 
 #### Week 6
