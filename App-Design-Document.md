@@ -145,13 +145,15 @@ Continue wk4
 * redesign invitee-view on event controller, orange select on top of highlighted
 * login cancel broken
 ***
-* after download app, must log in using same email that invited with. then display events invited to using email
-* everyone's dates in separate database entry.
+* tutorial alert when log in / tutorial in settings
+* create tutorial
 * stars my dates
 * host finalizes best time
+* after download app, must log in using same email that invited with. then display events invited to using email
+* everyone's dates in separate database entry.
 * delete invited event, pops back up
 * save dates to DatesChosen doesn't work in unwind segue
-* tutorial alert when log in / tutorial in settings
+* create alertController from send -> send final invite or send invite friends
 * display events on timeline chronologically by creationDate
 * create different sections of EventTableView, sort by hosting/inviting
 * change indicator color
