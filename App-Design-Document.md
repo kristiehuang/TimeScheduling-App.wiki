@@ -159,6 +159,7 @@ Continue wk4
 ***
 * flag
 * username cannot be repeated; sort findFriends by name/alphabetical
+* create groups of users / family, team, etc
 * after download app, must log in using same email that invited with. then display events invited to using email
 * everyone's dates in separate database entry.
 * create popup when selected date, implement datePicker in popup
